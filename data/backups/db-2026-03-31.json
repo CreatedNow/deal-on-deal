@@ -1,0 +1,1439 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-31T00:37:47.660906",
+  "metadata": {
+    "total_products": 28,
+    "total_offers": 59,
+    "platforms": [
+      "thebestdeal",
+      "moneyhero",
+      "moneysmart",
+      "hongkongcard",
+      "mrmiles",
+      "flyformiles"
+    ]
+  },
+  "products": [
+    {
+      "id": "citi-cashback",
+      "category": "credit-cards",
+      "name_en": "Citi Cash Back Card",
+      "name_zh": "花旗 Cash Back 信用卡",
+      "specs": {
+        "annualFee": "1st Year Free",
+        "baseReward": "2% Dining",
+        "type": "Cashback",
+        "minIncome": "HK$120k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/citi-cash-back-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 600,
+              "label": "HK$600 Apple"
+            },
+            {
+              "value": 700,
+              "label": "HK$700 Cash Rebate"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://thebestdeal.asia/#/products?product_type=credit_card"
+        },
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/citi-prestige-card",
+          "specs": {
+            "annualFee": "1st Year Free",
+            "baseReward": "2% Dining",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/citi-prestige-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.773433"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/citibank-premiermiles-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "1st Year Free",
+            "baseReward": "2% Dining",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/citibank-premiermiles-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.609639"
+        },
+        "hongkongcard": {
+          "platform": "hongkongcard",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.hongkongcard.com/cards/category/cash",
+          "specs": {
+            "annualFee": "1st Year Free",
+            "baseReward": "2% Dining",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.hongkongcard.com/cards/category/cash"
+          },
+          "crawled_at": "2026-03-31T00:37:46.843443"
+        },
+        "mrmiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 500,
+              "label": "Cash Rebate"
+            }
+          ],
+          "process_time": "12 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://www.mrmiles.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 200,
+              "label": "Cash Rebate"
+            }
+          ],
+          "process_time": "12 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://flyformiles.hk/#"
+        }
+      },
+      "reviews": [
+        {
+          "user": "Ka_Ho_92",
+          "rating": 5,
+          "comment_en": "TheBestDeal process was so fast. Got my rebate in 5 weeks.",
+          "comment_zh": "TheBestDeal 速度真係快，5個星期就收到回贈。"
+        },
+        {
+          "user": "FinanceProHK",
+          "rating": 4,
+          "comment_en": "Comparisons here saved me HK$400 today.",
+          "comment_zh": "喺度對比完真係慳咗$400。"
+        }
+      ]
+    },
+    {
+      "id": "amex-explorer",
+      "category": "credit-cards",
+      "name_en": "Amex Explorer Card",
+      "name_zh": "美國運通 Explorer 信用卡",
+      "specs": {
+        "annualFee": "1st Year Free",
+        "baseReward": "HK$3 = 1 Mile",
+        "type": "Miles",
+        "minIncome": "HK$300k",
+        "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/american-express-explorer-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 1500,
+              "label": "Exclusive Tech Gift"
+            },
+            {
+              "value": 2000,
+              "label": "Luxury Hotel Voucher"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://thebestdeal.asia/#/products?product_type=credit_card"
+        },
+        "moneyhero": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 500,
+              "label": "AirPods Pro"
+            }
+          ],
+          "process_time": "12-16 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/all"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/american-express-explorer-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "1st Year Free",
+            "baseReward": "HK$3 = 1 Mile",
+            "type": "Miles",
+            "minIncome": "HK$300k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/american-express-explorer-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.611644"
+        },
+        "mrmiles": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 1000,
+              "label": "AM Miles Booster"
+            }
+          ],
+          "process_time": "10 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://www.mrmiles.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 1200,
+              "label": "Direct Cash"
+            }
+          ],
+          "process_time": "10 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://flyformiles.hk/#"
+        }
+      },
+      "reviews": [
+        {
+          "user": "Wing_Chan",
+          "rating": 5,
+          "comment_en": "Highest reward found here. Don't go straight to bank.",
+          "comment_zh": "呢度搵到最高回贈，千祈唔好直接去銀行申請。"
+        },
+        {
+          "user": "TravelLover_HK",
+          "rating": 5,
+          "comment_en": "Verification actually works. Data is live.",
+          "comment_zh": "數據真係準，即時更新。"
+        }
+      ]
+    },
+    {
+      "id": "scb-loan",
+      "category": "loans",
+      "name_en": "SCB Personal Loan",
+      "name_zh": "渣打分期貸款",
+      "specs": {
+        "apr": "1.85% - 4.5%",
+        "maxTerm": "60 Months",
+        "minAmount": "HK$5,000"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 3500,
+              "label": "Cash Rebate"
+            },
+            {
+              "value": 4000,
+              "label": "High-end Smartphone"
+            }
+          ],
+          "process_time": "2-4 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 2000,
+              "label": "E-Coupon"
+            }
+          ],
+          "process_time": "8-12 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 1500,
+              "label": "Smart Points"
+            }
+          ],
+          "process_time": "10 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "hongkongcard": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 3000,
+              "label": "Coupon"
+            }
+          ],
+          "process_time": "6-8 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://www.hongkongcard.com/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "LoanCompareExpert",
+          "rating": 4,
+          "comment_en": "Smooth application. The cash rebate from TBD was exactly as shown.",
+          "comment_zh": "申請過程順暢。TBD 個現金回贈同呢度標嘅一樣。"
+        }
+      ]
+    },
+    {
+      "id": "livi-bank",
+      "category": "bank-accounts",
+      "name_en": "livi Bank Savings",
+      "name_zh": "livi Bank 儲蓄戶口",
+      "specs": {
+        "interest": "1% - 3% p.a.",
+        "minBalance": "HK$0",
+        "accountType": "Virtual Bank"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 300,
+              "label": "Startup Bonus"
+            },
+            {
+              "value": 350,
+              "label": "Referral Credit"
+            }
+          ],
+          "process_time": "Instant",
+          "requirement": "Account Opening",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 100,
+              "label": "Cashback"
+            }
+          ],
+          "process_time": "4 Weeks",
+          "requirement": "Account Opening",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 150,
+              "label": "HKTVmall Credit"
+            }
+          ],
+          "process_time": "4 Weeks",
+          "requirement": "Account Opening",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 250,
+              "label": "Cash"
+            }
+          ],
+          "process_time": "4 Weeks",
+          "requirement": "Account Opening",
+          "offer_url": "https://flyformiles.hk/#"
+        }
+      },
+      "reviews": [
+        {
+          "user": "VBank_Fan",
+          "rating": 5,
+          "comment_en": "Instant reward from TBD is a game changer.",
+          "comment_zh": "TBD 即時俾獎賞真係無敵。"
+        }
+      ]
+    },
+    {
+      "id": "tiger",
+      "category": "securities",
+      "name_en": "Tiger Brokers",
+      "name_zh": "老虎證券",
+      "specs": {
+        "commission": "US$0 (Promo)",
+        "market": "HK/US Stocks",
+        "minDeposit": "HK$10,000"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 500,
+              "label": "Stock Voucher"
+            },
+            {
+              "value": 600,
+              "label": "Trade Subsidy"
+            }
+          ],
+          "process_time": "2-3 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 200,
+              "label": "Stock Voucher"
+            }
+          ],
+          "process_time": "6-8 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 300,
+              "label": "Cash Rebate"
+            }
+          ],
+          "process_time": "6-8 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "hongkongcard": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 150,
+              "label": "Market Gift"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.hongkongcard.com/"
+        },
+        "mrmiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 400,
+              "label": "Market Points"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.mrmiles.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 350,
+              "label": "Cash"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://flyformiles.hk/#"
+        }
+      },
+      "reviews": [
+        {
+          "user": "Investor_Z",
+          "rating": 4,
+          "comment_en": "Best entry point for Tiger.",
+          "comment_zh": "開老虎戶口係呢度最抵。"
+        }
+      ]
+    },
+    {
+      "id": "scb-cathay",
+      "category": "credit-cards",
+      "name_en": "Standard Chartered Cathay Mastercard",
+      "name_zh": "渣打國泰 Mastercard",
+      "specs": {
+        "annualFee": "2,000 HKD",
+        "baseReward": "HK$6 = 1 Asia Mile",
+        "type": "Miles",
+        "minIncome": "HK$240k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-cathay-mastercard",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-cathay-mastercard",
+          "specs": {
+            "annualFee": "2,000 HKD",
+            "baseReward": "HK$6 = 1 Asia Mile",
+            "type": "Miles",
+            "minIncome": "HK$240k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-cathay-mastercard",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.771380"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "dbs-eminent",
+      "category": "credit-cards",
+      "name_en": "DBS Eminent Visa Platinum Card",
+      "name_zh": "星展 Eminent Visa 白金卡",
+      "specs": {
+        "annualFee": "1,800 HKD",
+        "baseReward": "5% Online",
+        "type": "Cashback",
+        "minIncome": "HK$150k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/dbs-eminent-visa-platinum-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/dbs-eminent-visa-platinum-card",
+          "specs": {
+            "annualFee": "1,800 HKD",
+            "baseReward": "5% Online",
+            "type": "Cashback",
+            "minIncome": "HK$150k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/dbs-eminent-visa-platinum-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.771523"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/dbs-eminent-visa-signature-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "1,800 HKD",
+            "baseReward": "5% Online",
+            "type": "Cashback",
+            "minIncome": "HK$150k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/dbs-eminent-visa-signature-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.611947"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "dbs-black",
+      "category": "credit-cards",
+      "name_en": "DBS Black World Mastercard",
+      "name_zh": "星展 Black World Mastercard",
+      "specs": {
+        "annualFee": "2,000 HKD",
+        "baseReward": "HK$6 = 1 DBS Point",
+        "type": "Points",
+        "minIncome": "HK$240k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/dbs-black-world-mastercard",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/dbs-black-world-mastercard",
+          "specs": {
+            "annualFee": "2,000 HKD",
+            "baseReward": "HK$6 = 1 DBS Point",
+            "type": "Points",
+            "minIncome": "HK$240k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/dbs-black-world-mastercard",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.771659"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/dbs-black-world-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "2,000 HKD",
+            "baseReward": "HK$6 = 1 DBS Point",
+            "type": "Points",
+            "minIncome": "HK$240k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/dbs-black-world-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.611803"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "scb-smart",
+      "category": "credit-cards",
+      "name_en": "Standard Chartered Smart Credit Card",
+      "name_zh": "渣打 Smart 信用卡",
+      "specs": {
+        "annualFee": "1,200 HKD",
+        "baseReward": "5% Mobile Payment",
+        "type": "Cashback",
+        "minIncome": "HK$120k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-smart-credit-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-smart-credit-card",
+          "specs": {
+            "annualFee": "1,200 HKD",
+            "baseReward": "5% Mobile Payment",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-smart-credit-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.771778"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/smart-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "1,200 HKD",
+            "baseReward": "5% Mobile Payment",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/smart-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.608193"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "cncbi-motion",
+      "category": "credit-cards",
+      "name_en": "CNCBI Motion Credit Card",
+      "name_zh": "中信銀行國際 Motion 信用卡",
+      "specs": {
+        "annualFee": "1,800 HKD",
+        "baseReward": "6% Dining",
+        "type": "Cashback",
+        "minIncome": "HK$150k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/cncbi-motion-credit-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/cncbi-motion-credit-card",
+          "specs": {
+            "annualFee": "1,800 HKD",
+            "baseReward": "6% Dining",
+            "type": "Cashback",
+            "minIncome": "HK$150k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/cncbi-motion-credit-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.771904"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "cncbi-gba",
+      "category": "credit-cards",
+      "name_en": "CNCBI GBA Dual Currency Credit Card",
+      "name_zh": "中信銀行國際大灣區雙幣信用卡",
+      "specs": {
+        "annualFee": "Waived",
+        "baseReward": "HK$4 = 1 Mile",
+        "type": "Miles",
+        "minIncome": "HK$120k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/cncbi-gba-dual-currency-credit-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/cncbi-gba-dual-currency-credit-card",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "HK$4 = 1 Mile",
+            "type": "Miles",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/cncbi-gba-dual-currency-credit-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.772034"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/bocom-greater-bay-area-cup-diamond-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "HK$4 = 1 Mile",
+            "type": "Miles",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/bocom-greater-bay-area-cup-diamond-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.610262"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "amex-platinum",
+      "category": "credit-cards",
+      "name_en": "The Platinum Card",
+      "name_zh": "美國運通白金卡",
+      "specs": {
+        "annualFee": "9,500 HKD",
+        "baseReward": "HK$6 = 1 MR Point",
+        "type": "Premium",
+        "minIncome": "HK$600k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/the-platinum-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/the-platinum-card",
+          "specs": {
+            "annualFee": "9,500 HKD",
+            "baseReward": "HK$6 = 1 MR Point",
+            "type": "Premium",
+            "minIncome": "HK$600k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/the-platinum-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.772180"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/platinum-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "9,500 HKD",
+            "baseReward": "HK$6 = 1 MR Point",
+            "type": "Premium",
+            "minIncome": "HK$600k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/platinum-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.612087"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "scb-simply-cash",
+      "category": "credit-cards",
+      "name_en": "Standard Chartered Simply Cash Visa",
+      "name_zh": "渣打 Simply Cash Visa 卡",
+      "specs": {
+        "annualFee": "Waived",
+        "baseReward": "1.5% All Spend",
+        "type": "Cashback",
+        "minIncome": "HK$120k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-simply-cash-visa",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-simply-cash-visa",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "1.5% All Spend",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/standard-chartered-simply-cash-visa",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.772314"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "hang-seng-mmpower",
+      "category": "credit-cards",
+      "name_en": "Hang Seng MMPOWER World Mastercard",
+      "name_zh": "恒生 MMPOWER World Mastercard",
+      "specs": {
+        "annualFee": "1,800 HKD",
+        "baseReward": "5% Online + Foreign",
+        "type": "Cashback",
+        "minIncome": "HK$120k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/hang-seng-mmpower-world-mastercard",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/hang-seng-mmpower-world-mastercard",
+          "specs": {
+            "annualFee": "1,800 HKD",
+            "baseReward": "5% Online + Foreign",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/hang-seng-mmpower-world-mastercard",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.772453"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/hang-seng-mmpower-world-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "1,800 HKD",
+            "baseReward": "5% Online + Foreign",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hang-seng-mmpower-world-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.608996"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "hang-seng-travel",
+      "category": "credit-cards",
+      "name_en": "Hang Seng Travel Visa Signature Card",
+      "name_zh": "恒生 Travel Visa Signature 卡",
+      "specs": {
+        "annualFee": "2,200 HKD",
+        "baseReward": "HK$4 = 1 Mile",
+        "type": "Miles",
+        "minIncome": "HK$240k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/hang-seng-travel-visa-signature-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/hang-seng-travel-visa-signature-card",
+          "specs": {
+            "annualFee": "2,200 HKD",
+            "baseReward": "HK$4 = 1 Mile",
+            "type": "Miles",
+            "minIncome": "HK$240k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/hang-seng-travel-visa-signature-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.772597"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/hang-seng-travel-plus-visa-signature-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "2,200 HKD",
+            "baseReward": "HK$4 = 1 Mile",
+            "type": "Miles",
+            "minIncome": "HK$240k",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hang-seng-travel-plus-visa-signature-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.611525"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "primecredit-earnmore",
+      "category": "credit-cards",
+      "name_en": "PrimeCredit EarnMORE UnionPay Diamond Card",
+      "name_zh": "安信 EarnMORE 銀聯鑽石卡",
+      "specs": {
+        "annualFee": "Waived",
+        "baseReward": "2% All Spend",
+        "type": "Cashback",
+        "minIncome": "HK$0",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/primecredit-earnmore-unionpay-diamond-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/primecredit-earnmore-unionpay-diamond-card",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "2% All Spend",
+            "type": "Cashback",
+            "minIncome": "HK$0",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/primecredit-earnmore-unionpay-diamond-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.772734"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/earnmore-unionpay-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "2% All Spend",
+            "type": "Cashback",
+            "minIncome": "HK$0",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/earnmore-unionpay-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.612886"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "primecredit-wewa",
+      "category": "credit-cards",
+      "name_en": "PrimeCredit WeWa Visa Signature Card",
+      "name_zh": "安信 WeWa Visa Signature 卡",
+      "specs": {
+        "annualFee": "Waived",
+        "baseReward": "4% Selected Categories",
+        "type": "Cashback",
+        "minIncome": "HK$0",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/primecredit-wewa-visa-signature-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/primecredit-wewa-visa-signature-card",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "4% Selected Categories",
+            "type": "Cashback",
+            "minIncome": "HK$0",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/primecredit-wewa-visa-signature-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.772871"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/wewa-visa-signature-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "4% Selected Categories",
+            "type": "Cashback",
+            "minIncome": "HK$0",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/wewa-visa-signature-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.610854"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "boc-chill",
+      "category": "credit-cards",
+      "name_en": "BOC Chill Platinum Card",
+      "name_zh": "中銀 Chill 白金卡",
+      "specs": {
+        "annualFee": "Waived",
+        "baseReward": "10% Selected Merchants",
+        "type": "Cashback",
+        "minIncome": "HK$120k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/boc-chill-platinum-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/boc-chill-platinum-card",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "10% Selected Merchants",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/boc-chill-platinum-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.773001"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "boc-bliss",
+      "category": "credit-cards",
+      "name_en": "BOC Bliss Card",
+      "name_zh": "中銀 Bliss 卡",
+      "specs": {
+        "annualFee": "Waived",
+        "baseReward": "5% Online",
+        "type": "Cashback",
+        "minIncome": "HK$120k",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/boc-bliss-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/boc-bliss-card",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "5% Online",
+            "type": "Cashback",
+            "minIncome": "HK$120k",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/boc-bliss-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.773230"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "sim-credit-card",
+      "category": "credit-cards",
+      "name_en": "SIM Credit Card",
+      "name_zh": "SIM 信用卡",
+      "specs": {
+        "annualFee": "Waived",
+        "baseReward": "8% Online",
+        "type": "Cashback",
+        "minIncome": "HK$0",
+        "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/sim-credit-card",
+        "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+      },
+      "offers": {
+        "moneyhero": {
+          "platform": "moneyhero",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneyhero.com.hk/zh/credit-card/products/sim-credit-card",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "8% Online",
+            "type": "Cashback",
+            "minIncome": "HK$0",
+            "productUrl": "https://www.moneyhero.com.hk/zh/credit-card/products/sim-credit-card",
+            "applyUrl": "https://www.moneyhero.com.hk/zh/apply/PLACEHOLDER"
+          },
+          "crawled_at": "2026-03-31T00:37:42.773610"
+        },
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/sim-world-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "annualFee": "Waived",
+            "baseReward": "8% Online",
+            "type": "Cashback",
+            "minIncome": "HK$0",
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/sim-world-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.609177"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "agoda",
+      "category": "cashback",
+      "name_en": "Agoda",
+      "name_zh": "Agoda 雅高達",
+      "specs": {
+        "category": "Travel",
+        "trackingTime": "3 days",
+        "payoutTime": "60-90 Days"
+      },
+      "offers": {
+        "hktvmall": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 6.0,
+              "label": "Base Rebate"
+            }
+          ],
+          "process_time": "60-90 Days",
+          "requirement": "Any booking",
+          "offer_url": "https://www.hktvmall.com/"
+        },
+        "shopback": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 7.0,
+              "label": "App Only Promo"
+            },
+            {
+              "value": 5.0,
+              "label": "Desktop Rate"
+            }
+          ],
+          "process_time": "60-120 Days",
+          "requirement": "App booking only",
+          "offer_url": "https://www.shopback.com.hk/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "HotelFinder",
+          "rating": 4,
+          "comment_en": "Shopback rate is higher but tracking is slow.",
+          "comment_zh": "Shopback 回贈高啲，但係追蹤比較慢。"
+        }
+      ]
+    },
+    {
+      "id": "hsbc---easy---",
+      "category": "credit-cards",
+      "name_en": "滙豐easy信用卡",
+      "name_zh": "滙豐easy信用卡",
+      "specs": {
+        "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-visa-platinum-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+      },
+      "offers": {
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-visa-platinum-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-visa-platinum-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.605920"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "hsbc-------",
+      "category": "credit-cards",
+      "name_en": "滙豐滙財金卡",
+      "name_zh": "滙豐滙財金卡",
+      "specs": {
+        "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-visa-gold-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+      },
+      "offers": {
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-visa-gold-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-visa-gold-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.608424"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "scb-----mastercard--",
+      "category": "credit-cards",
+      "name_en": "渣打國泰Mastercard ®",
+      "name_zh": "渣打國泰Mastercard ®",
+      "specs": {
+        "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/standard-chartered-cathay-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+      },
+      "offers": {
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/standard-chartered-cathay-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/standard-chartered-cathay-mastercard?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.608639"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "hsbc---red----",
+      "category": "credit-cards",
+      "name_en": "滙豐Red 信用卡",
+      "name_zh": "滙豐Red 信用卡",
+      "specs": {
+        "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-red-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+      },
+      "offers": {
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-red-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-red-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.608846"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "hsbc---everymile---",
+      "category": "credit-cards",
+      "name_en": "滙豐EveryMile信用卡",
+      "name_zh": "滙豐EveryMile信用卡",
+      "specs": {
+        "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-everymile-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+      },
+      "offers": {
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-everymile-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-everymile-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.611182"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "hsbc---pulse---------",
+      "category": "credit-cards",
+      "name_en": "滙豐Pulse銀聯雙幣鑽石信用卡",
+      "name_zh": "滙豐Pulse銀聯雙幣鑽石信用卡",
+      "specs": {
+        "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-pulse-unionpay-dual-currency-diamond-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+      },
+      "offers": {
+        "moneysmart": {
+          "platform": "moneysmart",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-pulse-unionpay-dual-currency-diamond-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended",
+          "specs": {
+            "productUrl": "https://www.moneysmart.hk/zh-hk/credit-cards/hsbc-pulse-unionpay-dual-currency-diamond-credit-card?provider_slugs%5B%5D=-1&amp;category_slug=best-credit-cards&amp;sort_by=recommended"
+          },
+          "crawled_at": "2026-03-31T00:37:45.613721"
+        }
+      },
+      "reviews": []
+    },
+    {
+      "id": "",
+      "category": "credit-cards",
+      "name_en": "獨家獎賞",
+      "name_zh": "獨家獎賞",
+      "specs": {
+        "productUrl": "https://www.hongkongcard.com/cards/category/hongkongcard_special"
+      },
+      "offers": {
+        "hongkongcard": {
+          "platform": "hongkongcard",
+          "bank_reward": 0,
+          "extra_options": [],
+          "process_time": "—",
+          "requirement": "—",
+          "offer_url": "https://www.hongkongcard.com/cards/product/scb-cx-mastercard",
+          "specs": {
+            "productUrl": "https://www.hongkongcard.com/cards/product/scb-cx-mastercard"
+          },
+          "crawled_at": "2026-03-31T00:37:46.844857"
+        }
+      },
+      "reviews": []
+    }
+  ],
+  "platforms": [
+    {
+      "id": "thebestdeal",
+      "name": "TheBestDeal",
+      "color": "#FF1493",
+      "icon": "star"
+    },
+    {
+      "id": "moneyhero",
+      "name": "MoneyHero",
+      "color": "#0052ff",
+      "icon": "zap"
+    },
+    {
+      "id": "moneysmart",
+      "name": "MoneySmart",
+      "color": "#00cc88",
+      "icon": "shield-check"
+    },
+    {
+      "id": "hongkongcard",
+      "name": "HongKongCard",
+      "color": "#003399",
+      "icon": "credit-card"
+    },
+    {
+      "id": "mrmiles",
+      "name": "MrMiles",
+      "color": "#004a99",
+      "icon": "plane"
+    },
+    {
+      "id": "flyformiles",
+      "name": "FlyForMiles",
+      "color": "#00adef",
+      "icon": "map"
+    }
+  ],
+  "crawl_logs": [
+    {
+      "platform": "thebestdeal",
+      "status": "success",
+      "items_count": 0,
+      "started_at": "2026-03-31T00:37:37.858574",
+      "completed_at": "2026-03-31T00:37:37.858577"
+    },
+    {
+      "platform": "moneyhero",
+      "status": "success",
+      "items_count": 19,
+      "started_at": "2026-03-31T00:37:42.777662",
+      "completed_at": "2026-03-31T00:37:42.777665"
+    },
+    {
+      "platform": "moneysmart",
+      "status": "success",
+      "items_count": 20,
+      "started_at": "2026-03-31T00:37:45.623263",
+      "completed_at": "2026-03-31T00:37:45.623265"
+    },
+    {
+      "platform": "hongkongcard",
+      "status": "success",
+      "items_count": 15,
+      "started_at": "2026-03-31T00:37:46.847330",
+      "completed_at": "2026-03-31T00:37:46.847332"
+    },
+    {
+      "platform": "mrmiles",
+      "status": "success",
+      "items_count": 0,
+      "started_at": "2026-03-31T00:37:47.660152",
+      "completed_at": "2026-03-31T00:37:47.660161"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# 本機捷徑：抓取 MoneyHero 信用卡 best-deals 頁產品/申請連結
+# 用法: mh-best-deals | mh-best-deals --json | mh-best-deals --out data/mh-credit-cards.json
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$DIR/fetch_moneyhero_best_deals.py" "$@"

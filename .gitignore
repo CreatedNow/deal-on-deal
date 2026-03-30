@@ -1,0 +1,5 @@
+# OpenCLI exploration metadata
+.opencli/
+
+# Agent instructions (local only)
+AGENTS.md

@@ -1,0 +1,558 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-30T17:05:05.302038",
+  "metadata": {
+    "total_products": 6,
+    "total_offers": 27,
+    "platforms": [
+      "moneyhero",
+      "moneysmart",
+      "hongkongcard",
+      "mrmiles",
+      "flyformiles",
+      "hktvmall",
+      "shopback",
+      "thebestdeal"
+    ]
+  },
+  "products": [
+    {
+      "id": "citi-cashback",
+      "category": "credit-cards",
+      "name_en": "Citi Cash Back Card",
+      "name_zh": "花旗 Cash Back 信用卡",
+      "specs": {
+        "annualFee": "1st Year Free",
+        "baseReward": "2% Dining",
+        "type": "Cashback",
+        "minIncome": "HK$120k"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 600,
+              "label": "HK$600 Apple"
+            },
+            {
+              "value": 700,
+              "label": "HK$700 Cash Rebate"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 300,
+              "label": "HK$300 Coupon"
+            }
+          ],
+          "process_time": "16 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 800,
+          "extra_options": [],
+          "process_time": "10-14 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "hongkongcard": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 400,
+              "label": "Supermarket Voucher"
+            }
+          ],
+          "process_time": "8 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://www.hongkongcard.com/"
+        },
+        "mrmiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 500,
+              "label": "Cash Rebate"
+            }
+          ],
+          "process_time": "12 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://www.mrmiles.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 200,
+              "label": "Cash Rebate"
+            }
+          ],
+          "process_time": "12 Weeks",
+          "requirement": "HK$8,000 Spend",
+          "offer_url": "https://flyformiles.hk/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "Ka_Ho_92",
+          "rating": 5,
+          "comment_en": "TheBestDeal process was so fast. Got my rebate in 5 weeks.",
+          "comment_zh": "TheBestDeal 速度真係快，5個星期就收到回贈。"
+        },
+        {
+          "user": "FinanceProHK",
+          "rating": 4,
+          "comment_en": "Comparisons here saved me HK$400 today.",
+          "comment_zh": "喺度對比完真係慳咗$400。"
+        }
+      ]
+    },
+    {
+      "id": "amex-explorer",
+      "category": "credit-cards",
+      "name_en": "Amex Explorer Card",
+      "name_zh": "美國運通 Explorer 信用卡",
+      "specs": {
+        "annualFee": "1st Year Free",
+        "baseReward": "HK$3 = 1 Mile",
+        "type": "Miles",
+        "minIncome": "HK$300k"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 1500,
+              "label": "Exclusive Tech Gift"
+            },
+            {
+              "value": 2000,
+              "label": "Luxury Hotel Voucher"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 500,
+              "label": "AirPods Pro"
+            }
+          ],
+          "process_time": "12-16 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 800,
+              "label": "iPad (9th Gen)"
+            },
+            {
+              "value": 700,
+              "label": "Dyson Supersonic"
+            }
+          ],
+          "process_time": "12 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "mrmiles": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 1000,
+              "label": "AM Miles Booster"
+            }
+          ],
+          "process_time": "10 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://www.mrmiles.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 3000,
+          "extra_options": [
+            {
+              "value": 1200,
+              "label": "Direct Cash"
+            }
+          ],
+          "process_time": "10 Weeks",
+          "requirement": "HK$5,000 Spend",
+          "offer_url": "https://flyformiles.hk/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "Wing_Chan",
+          "rating": 5,
+          "comment_en": "Highest reward found here. Don't go straight to bank.",
+          "comment_zh": "呢度搵到最高回贈，千祈唔好直接去銀行申請。"
+        },
+        {
+          "user": "TravelLover_HK",
+          "rating": 5,
+          "comment_en": "Verification actually works. Data is live.",
+          "comment_zh": "數據真係準，即時更新。"
+        }
+      ]
+    },
+    {
+      "id": "scb-loan",
+      "category": "loans",
+      "name_en": "SCB Personal Loan",
+      "name_zh": "渣打分期貸款",
+      "specs": {
+        "apr": "1.85% - 4.5%",
+        "maxTerm": "60 Months",
+        "minAmount": "HK$5,000"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 3500,
+              "label": "Cash Rebate"
+            },
+            {
+              "value": 4000,
+              "label": "High-end Smartphone"
+            }
+          ],
+          "process_time": "2-4 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 2000,
+              "label": "E-Coupon"
+            }
+          ],
+          "process_time": "8-12 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 1500,
+              "label": "Smart Points"
+            }
+          ],
+          "process_time": "10 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "hongkongcard": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 3000,
+              "label": "Coupon"
+            }
+          ],
+          "process_time": "6-8 Weeks",
+          "requirement": "Drawdown > HK$100k",
+          "offer_url": "https://www.hongkongcard.com/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "LoanCompareExpert",
+          "rating": 4,
+          "comment_en": "Smooth application. The cash rebate from TBD was exactly as shown.",
+          "comment_zh": "申請過程順暢。TBD 個現金回贈同呢度標嘅一樣。"
+        }
+      ]
+    },
+    {
+      "id": "livi-bank",
+      "category": "bank-accounts",
+      "name_en": "livi Bank Savings",
+      "name_zh": "livi Bank 儲蓄戶口",
+      "specs": {
+        "interest": "1% - 3% p.a.",
+        "minBalance": "HK$0",
+        "accountType": "Virtual Bank"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 300,
+              "label": "Startup Bonus"
+            },
+            {
+              "value": 350,
+              "label": "Referral Credit"
+            }
+          ],
+          "process_time": "Instant",
+          "requirement": "Account Opening",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 100,
+              "label": "Cashback"
+            }
+          ],
+          "process_time": "4 Weeks",
+          "requirement": "Account Opening",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 150,
+              "label": "HKTVmall Credit"
+            }
+          ],
+          "process_time": "4 Weeks",
+          "requirement": "Account Opening",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 200,
+          "extra_options": [
+            {
+              "value": 250,
+              "label": "Cash"
+            }
+          ],
+          "process_time": "4 Weeks",
+          "requirement": "Account Opening",
+          "offer_url": "https://flyformiles.hk/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "VBank_Fan",
+          "rating": 5,
+          "comment_en": "Instant reward from TBD is a game changer.",
+          "comment_zh": "TBD 即時俾獎賞真係無敵。"
+        }
+      ]
+    },
+    {
+      "id": "tiger",
+      "category": "securities",
+      "name_en": "Tiger Brokers",
+      "name_zh": "老虎證券",
+      "specs": {
+        "commission": "US$0 (Promo)",
+        "market": "HK/US Stocks",
+        "minDeposit": "HK$10,000"
+      },
+      "offers": {
+        "thebestdeal": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 500,
+              "label": "Stock Voucher"
+            },
+            {
+              "value": 600,
+              "label": "Trade Subsidy"
+            }
+          ],
+          "process_time": "2-3 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://thebestdeal.asia/"
+        },
+        "moneyhero": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 200,
+              "label": "Stock Voucher"
+            }
+          ],
+          "process_time": "6-8 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.moneyhero.com.hk/"
+        },
+        "moneysmart": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 300,
+              "label": "Cash Rebate"
+            }
+          ],
+          "process_time": "6-8 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.moneysmart.hk/"
+        },
+        "hongkongcard": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 150,
+              "label": "Market Gift"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.hongkongcard.com/"
+        },
+        "mrmiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 400,
+              "label": "Market Points"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://www.mrmiles.hk/"
+        },
+        "flyformiles": {
+          "bank_reward": 800,
+          "extra_options": [
+            {
+              "value": 350,
+              "label": "Cash"
+            }
+          ],
+          "process_time": "4-6 Weeks",
+          "requirement": "Deposit HK$10k",
+          "offer_url": "https://flyformiles.hk/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "Investor_Z",
+          "rating": 4,
+          "comment_en": "Best entry point for Tiger.",
+          "comment_zh": "開老虎戶口係呢度最抵。"
+        }
+      ]
+    },
+    {
+      "id": "agoda",
+      "category": "cashback",
+      "name_en": "Agoda",
+      "name_zh": "Agoda 雅高達",
+      "specs": {
+        "category": "Travel",
+        "trackingTime": "3 days",
+        "payoutTime": "60-90 Days"
+      },
+      "offers": {
+        "hktvmall": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 6.0,
+              "label": "Base Rebate"
+            }
+          ],
+          "process_time": "60-90 Days",
+          "requirement": "Any booking",
+          "offer_url": "https://www.hktvmall.com/"
+        },
+        "shopback": {
+          "bank_reward": 0,
+          "extra_options": [
+            {
+              "value": 7.0,
+              "label": "App Only Promo"
+            },
+            {
+              "value": 5.0,
+              "label": "Desktop Rate"
+            }
+          ],
+          "process_time": "60-120 Days",
+          "requirement": "App booking only",
+          "offer_url": "https://www.shopback.com.hk/"
+        }
+      },
+      "reviews": [
+        {
+          "user": "HotelFinder",
+          "rating": 4,
+          "comment_en": "Shopback rate is higher but tracking is slow.",
+          "comment_zh": "Shopback 回贈高啲，但係追蹤比較慢。"
+        }
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "id": "moneyhero",
+      "name": "MoneyHero",
+      "color": "#0052ff",
+      "icon": "zap"
+    },
+    {
+      "id": "moneysmart",
+      "name": "MoneySmart",
+      "color": "#00cc88",
+      "icon": "shield-check"
+    },
+    {
+      "id": "hongkongcard",
+      "name": "HongKongCard",
+      "color": "#003399",
+      "icon": "credit-card"
+    },
+    {
+      "id": "mrmiles",
+      "name": "MrMiles",
+      "color": "#004a99",
+      "icon": "plane"
+    },
+    {
+      "id": "flyformiles",
+      "name": "FlyForMiles",
+      "color": "#00adef",
+      "icon": "map"
+    },
+    {
+      "id": "hktvmall",
+      "name": "HKTVmall",
+      "color": "#7fa32b",
+      "icon": "shopping-cart"
+    },
+    {
+      "id": "shopback",
+      "name": "ShopBack",
+      "color": "#ff4747",
+      "icon": "percent"
+    },
+    {
+      "id": "thebestdeal",
+      "name": "TheBestDeal",
+      "color": "#FF1493",
+      "icon": "star"
+    }
+  ],
+  "crawl_logs": []
+}

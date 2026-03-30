@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deal on Deal | 每日「比較」各大平台</title>
+
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+
+        tailwind.config = {
+
+            darkMode: 'class',
+
+            theme: {
+
+                extend: {
+
+                    fontFamily: {
+
+                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+
+                    },
+
+                    colors: {
+
+                        navy: { 50: '#f0f4f8', 100: '#d9e2ec', 200: '#bcccdc', 300: '#9fb3c8', 400: '#829ab1', 500: '#627d98', 600: '#486581', 700: '#334e68', 800: '#243b53', 900: '#102a43', 950: '#0b1c2d' },
+
+                        brand: {
+
+                            light: '#FF69B4',
+
+                            DEFAULT: '#FF1493',
+
+                            dark: '#C71585'
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+
+    <style>
+
+        .table-scroll::-webkit-scrollbar { height: 8px; width: 8px; }
+
+        .table-scroll::-webkit-scrollbar-track { background: rgba(0,0,0,0.05); border-radius: 4px; }
+
+        .dark .table-scroll::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
+
+        .table-scroll::-webkit-scrollbar-thumb { background: rgba(255, 20, 147, 0.5); border-radius: 4px; }
+
+        .sticky-col { position: sticky; left: 0; z-index: 10; }
+
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+
+        .brand-logo-img { filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1)); transition: transform 0.2s; }
+
+        .brand-logo-img:hover { transform: scale(1.05); }
+
+        .review-card { min-width: 280px; transition: transform 0.2s; }
+
+        .review-card:hover { transform: translateY(-2px); }
+
+    </style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-900 dark:bg-navy-950 dark:text-gray-100 transition-colors duration-300 antialiased flex flex-col min-h-screen">
+
+
+
+    <!-- 導航欄 -->
+
+    <nav class="fixed w-full z-50 bg-white/90 dark:bg-navy-900/90 backdrop-blur-md border-b border-gray-200 dark:border-navy-800">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="flex justify-between h-16 items-center">
+
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.location.reload()">
+
+                    <i data-lucide="zap" class="h-8 w-8 text-brand"></i>
+
+                    <span class="font-black text-2xl tracking-tighter italic text-gray-900 dark:text-white">Deal on Deal</span>
+
+                </div>
+
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium" id="nav-links">
+
+                    <a href="#compare-section" onclick="switchTab('credit-cards')" data-i18n="nav-cc" class="hover:text-brand transition-colors">Credit Cards</a>
+
+                    <a href="#compare-section" onclick="switchTab('loans')" data-i18n="nav-loans" class="hover:text-brand transition-colors">Loans</a>
+
+                    <a href="#compare-section" onclick="switchTab('bank-accounts')" data-i18n="nav-bank" class="hover:text-brand transition-colors">Bank Accounts</a>
+
+                    <a href="#compare-section" onclick="switchTab('securities')" data-i18n="nav-securities" class="hover:text-brand transition-colors">Securities</a>
+
+                    <a href="#compare-section" onclick="switchTab('cashback')" data-i18n="nav-cashback" class="hover:text-brand transition-colors">Cashback</a>
+
+                </div>
+
+                <div class="flex items-center space-x-2 sm:space-x-4">
+
+                    <button id="lang-toggle" class="px-3 py-1.5 text-xs font-bold border border-gray-200 dark:border-navy-700 rounded-lg hover:bg-gray-100 dark:hover:bg-navy-800 transition-colors flex items-center gap-1">
+
+                        <i data-lucide="languages" class="h-3 w-3"></i>
+
+                        <span id="lang-text">EN</span>
+
+                    </button>
+
+                    <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-navy-800 transition-colors">
+
+                        <i data-lucide="moon" class="h-5 w-5 hidden dark:block text-gray-300"></i>
+
+                        <i data-lucide="sun" class="h-5 w-5 block dark:hidden text-gray-600"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- 頁首 -->
+
+    <header class="pt-24 pb-12 sm:pt-32 sm:pb-12 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50 dark:from-navy-900 dark:to-navy-950 text-center">
+
+        <div class="max-w-4xl mx-auto">
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-gray-900 dark:text-white mb-4" id="hero-title">
+
+                Daily compare the <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-light to-brand">comparators.</span>
+
+            </h1>
+
+            <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto" data-i18n="hero-desc">
+
+                Maximize your gain. Side-by-side verification to ensure you extract every dollar of benefit from the market.
+
+            </p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10 max-w-3xl mx-auto">
+
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+
+                    <p class="text-2xl font-black text-brand">14,208</p>
+
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-checks">Optimization Checks</p>
+
+                </div>
+
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+
+                    <p class="text-2xl font-black text-brand">HK$3.8M</p>
+
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-rewards">Value Unlocked</p>
+
+                </div>
+
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+
+                    <p class="text-2xl font-black text-brand">99.2%</p>
+
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-verify">Accuracy Rate</p>
+
+                </div>
+
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+
+                    <p class="text-2xl font-black text-brand">124+</p>
+
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-sources">Live Platforms</p>
+
+                </div>
+
+            </div>
+
+            <button id="update-offers-btn" class="w-full sm:w-auto px-8 py-3.5 border border-brand/20 text-base font-bold rounded-lg text-brand dark:text-brand-light bg-brand/5 dark:bg-brand/10 hover:bg-brand/10 dark:hover:bg-brand/20 flex items-center justify-center gap-2 transition-all mx-auto">
+
+                <i data-lucide="refresh-cw" class="h-5 w-5" id="update-icon"></i>
+
+                <span data-i18n="btn-refresh">Scan Market for Top Gains</span>
+
+            </button>
+
+            <p class="text-sm text-gray-500 mt-6 flex items-center justify-center gap-1.5 font-medium">
+
+                <i data-lucide="clock" class="h-4 w-4"></i> <span data-i18n="last-updated">Last scan:</span> <span id="last-updated-time"></span>
+
+            </p>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- 主要比較區 -->
+
+    <main id="compare-section" class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+
+        <!-- 分頁標籤 -->
+
+        <div class="flex overflow-x-auto border-b border-gray-200 dark:border-navy-800 mb-8 hide-scrollbar" id="tab-bar">
+
+            <button onclick="switchTab('credit-cards')" id="tab-credit-cards" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 font-bold text-sm flex items-center gap-2 transition-colors border-brand text-brand">
+
+                <i data-lucide="credit-card" class="h-4 w-4"></i> <span data-i18n="nav-cc">Credit Cards</span>
+
+            </button>
+
+            <button onclick="switchTab('loans')" id="tab-loans" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+
+                <i data-lucide="banknote" class="h-4 w-4"></i> <span data-i18n="nav-loans">Loans</span>
+
+            </button>
+
+            <button onclick="switchTab('bank-accounts')" id="tab-bank-accounts" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+
+                <i data-lucide="landmark" class="h-4 w-4"></i> <span data-i18n="nav-bank">Bank Accounts</span>
+
+            </button>
+
+            <button onclick="switchTab('securities')" id="tab-securities" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+
+                <i data-lucide="trending-up" class="h-4 w-4"></i> <span data-i18n="nav-securities">Securities</span>
+
+            </button>
+
+            <button onclick="switchTab('cashback')" id="tab-cashback" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+
+                <i data-lucide="shopping-bag" class="h-4 w-4"></i> <span data-i18n="nav-cashback">Cashback</span>
+
+            </button>
+
+        </div>
+
+
+
+        <div id="tab-content">
+
+            <!-- 產品選擇與圖表摘要 -->
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+
+                <div class="lg:col-span-1 bg-white dark:bg-navy-900 rounded-xl border border-gray-200 dark:border-navy-800 p-5 shadow-sm">
+
+                    <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" data-i18n="label-select-prod">Target Product</label>
+
+                    <select id="product-selector" class="block w-full px-3 py-2.5 text-base border-gray-300 dark:border-navy-700 rounded-lg bg-gray-50 dark:bg-navy-950 text-gray-900 dark:text-white focus:ring-brand cursor-pointer font-bold"></select>
+
+                    <div class="mt-6 pt-6 border-t border-gray-100 dark:border-navy-800">
+
+                        <h4 class="text-xs font-bold text-brand uppercase tracking-widest mb-3" data-i18n="label-core-details">Product Benchmark</h4>
+
+                        <ul id="product-specs" class="space-y-3 text-sm"></ul>
+
+                    </div>
+
+                </div>
+
+                <div class="lg:col-span-2 flex flex-col gap-6">
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                        <div class="bg-brand text-white rounded-xl p-6 shadow-xl relative overflow-hidden">
+
+                            <div class="relative z-10">
+
+                                <h3 class="text-xs font-bold uppercase tracking-widest opacity-80 mb-1" data-i18n="label-recom-platform">Optimal Yield Platform</h3>
+
+                                <p id="best-site-name" class="text-3xl font-black mb-2">Analyzing...</p>
+
+                                <p id="best-site-reason" class="text-xs bg-white/20 inline-block px-2 py-1 rounded font-medium"></p>
+
+                            </div>
+
+                            <i data-lucide="award" class="absolute -right-4 -bottom-4 h-32 w-32 opacity-10 rotate-12"></i>
+
+                        </div>
+
+                        <div class="bg-white dark:bg-navy-900 rounded-xl border border-gray-200 dark:border-navy-800 p-4 shadow-sm h-full min-h-[160px] flex flex-col">
+
+                            <h3 id="chart-title" class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" data-i18n="label-chart-title">Profit Opportunity (HK$)</h3>
+
+                            <div class="flex-grow relative w-full h-full">
+
+                                <canvas id="valueChart"></canvas>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <div class="bg-gray-100/50 dark:bg-navy-900/50 rounded-xl p-4 border border-gray-200 dark:border-navy-800">
+
+                        <div class="flex justify-between items-center mb-3">
+
+                            <h3 class="text-xs font-bold text-gray-500 uppercase tracking-widest flex items-center gap-2">
+
+                                <i data-lucide="message-square" class="h-3 w-3"></i> <span data-i18n="label-voices">Profit Strategy Insights (HK)</span>
+
+                            </h3>
+
+                            <div class="flex gap-1" id="star-summary"></div>
+
+                        </div>
+
+                        <div class="flex gap-4 overflow-x-auto hide-scrollbar pb-2" id="reviews-container"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- 詳細對比表格 -->
+
+            <div class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-gray-200 dark:border-navy-800 overflow-hidden">
+
+                <div class="px-5 py-4 border-b border-gray-200 dark:border-navy-800 flex justify-start items-center bg-gray-50 dark:bg-navy-950/50">
+
+                    <img id="analysis-header-img" src="螢幕截圖 2026-03-30 上午11.50.49.png" alt="Live Alpha Analysis" class="h-8 w-auto object-contain" onerror="this.style.display='none';">
+
+                    <span class="text-xs font-black uppercase text-gray-400 ml-2 tracking-tighter">Real-time Alpha Comparison</span>
+
+                </div>
+
+                <div class="overflow-x-auto table-scroll">
+
+                    <table class="w-full text-left border-collapse min-w-[1000px]">
+
+                        <thead>
+
+                            <tr id="table-head-row" class="bg-gray-50 dark:bg-navy-950/50 text-[10px] uppercase font-bold text-gray-400 border-b border-gray-200 dark:border-navy-800"></tr>
+
+                        </thead>
+
+                        <tbody id="comparison-table-body" class="text-sm divide-y divide-gray-100 dark:divide-navy-800 font-medium"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- 頁尾 -->
+
+    <footer class="bg-white dark:bg-navy-900 border-t border-gray-200 dark:border-navy-800 mt-auto pt-12 pb-8 px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+
+            <div class="space-y-4">
+
+                <div class="flex items-center gap-2">
+
+                    <i data-lucide="zap" class="h-6 w-6 text-brand"></i>
+
+                    <span class="font-black text-xl tracking-tighter italic text-gray-900 dark:text-white">Deal on Deal</span>
+
+                </div>
+
+                <p class="text-xs text-gray-500 dark:text-gray-400 leading-relaxed max-w-xs" data-i18n="footer-brand-desc">
+
+                    香港首個專為極大化獎賞收益而設的對比平台。我們實時掃描全港各大推廣活動，助你鎖定隱藏利潤。
+
+                </p>
+
+            </div>
+
+            
+
+            <div class="space-y-4">
+
+                <h4 class="text-xs font-black text-gray-900 dark:text-white uppercase tracking-widest" data-i18n="footer-social-title">Follow Us 追蹤我們</h4>
+
+                <div class="flex gap-4">
+
+                    <a href="#" class="h-10 w-10 rounded-full bg-gray-100 dark:bg-navy-800 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-brand hover:text-white transition-all">
+
+                        <i data-lucide="instagram" class="h-5 w-5"></i>
+
+                    </a>
+
+                    <a href="#" class="h-10 w-10 rounded-full bg-gray-100 dark:bg-navy-800 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-brand hover:text-white transition-all">
+
+                        <i data-lucide="at-sign" class="h-5 w-5"></i>
+
+                    </a>
+
+                    <a href="#" class="h-10 w-10 rounded-full bg-gray-100 dark:bg-navy-800 flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-brand hover:text-white transition-all">
+
+                        <i data-lucide="facebook" class="h-5 w-5"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="space-y-4">
+
+                <h4 class="text-xs font-black text-gray-900 dark:text-white uppercase tracking-widest" data-i18n="footer-legal-title">Legal 法律聲明</h4>
+
+                <div class="flex flex-col gap-2 text-xs text-gray-500 dark:text-gray-400 font-medium">
+
+                    <a href="#" class="hover:text-brand transition-colors" data-i18n="footer-terms">Terms of Use 使用條款</a>
+
+                    <a href="#" class="hover:text-brand transition-colors" data-i18n="footer-privacy">Privacy Policy 隱私政策</a>
+
+                    <a href="#" class="hover:text-brand transition-colors" data-i18n="footer-cookies">Cookie Settings Cookie 設定</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="max-w-7xl mx-auto pt-8 border-t border-gray-100 dark:border-navy-800 text-center space-y-4">
+
+            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="footer-copy">
+
+                &copy; 2026 Deal on Deal. 版權所有.
+
+            </p>
+
+            <p class="text-[10px] text-gray-400 max-w-3xl mx-auto leading-relaxed" data-i18n="footer-notice">
+
+                By using this website, you signify your acceptance of our Terms of Use and Privacy Policy. All comparative data is for reference only and subject to the final announcement of the respective financial institutions and platforms.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- 提示框 -->
+
+    <div id="toast" class="fixed bottom-4 right-4 z-50 transform translate-y-full opacity-0 flex items-center gap-3 bg-gray-900 dark:bg-white text-white dark:text-gray-900 px-4 py-3 rounded-lg shadow-xl transition-all duration-300">
+
+        <div class="bg-brand rounded-full p-1"><i data-lucide="check" class="h-4 w-4 text-white"></i></div>
+
+        <div><p class="text-sm font-bold" id="toast-msg"></p></div>
+
+    </div>
+
+
+
+    <script>
+
+        const i18n = {
+
+            en: {
+
+                'hero-title': 'Daily compare the <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-light to-brand">comparators.</span>',
+
+                'hero-desc': 'Maximize your gain. Side-by-side verification to ensure you extract every dollar of benefit from the market.',
+
+                'stat-checks': 'Optimization Checks', 'stat-rewards': 'Value Unlocked', 'stat-verify': 'Accuracy Rate', 'stat-sources': 'Live Platforms',
+
+                'nav-cc': 'Credit Cards', 'nav-loans': 'Loans', 'nav-bank': 'Bank Accounts', 'nav-securities': 'Securities', 'nav-cashback': 'Cashback',
+
+                'btn-refresh': 'Scan Market for Top Gains', 'last-updated': 'Last scan:', 'label-select-prod': 'Target Product', 'label-core-details': 'Product Benchmark',
+
+                'label-recom-platform': 'Optimal Yield Platform', 'label-chart-title': 'Profit Opportunity (HK$)', 'label-chart-title-percent': 'Yield Rate Contrast (%)',
+
+                'col-point': 'Profit Metric', 'm-bank': 'Bank Yield', 'm-extra': 'Exclusive Add-ons', 'm-details': 'Yield Mechanics',
+
+                'm-process': 'Exclusive Add-ons T&C', 'm-req': 'Eligibility Threshold', 'm-total': 'Max Potential Value', 'm-link': 'Direct Execution', 'best-reason': 'Highest market alpha identified.',
+
+                'check-src': 'Claim Max Yield', 'not-listed': 'Locked', 'toast-success': 'Market arbitrage opportunities verified.', 'select-one': 'Choose the high-yield option',
+
+                'label-voices': 'Profit Strategy Insights (HK)',
+
+                'footer-brand-desc': 'Hong Kong\'s premier comparison platform dedicated to maximizing reward yields. We scan the market in real-time to lock in hidden alpha.',
+
+                'footer-social-title': 'Follow Us', 'footer-legal-title': 'Legal', 'footer-terms': 'Terms of Use', 'footer-privacy': 'Privacy Policy', 'footer-cookies': 'Cookie Settings',
+
+                'footer-copy': '&copy; 2026 Deal on Deal. All rights reserved.',
+
+                'footer-notice': 'By using this website, you signify your acceptance of our Terms of Use and Privacy Policy. All comparative data is for reference only.'
+
+            },
+
+            zh: {
+
+                'hero-title': '每日「比較」<span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-light to-brand">各大獎賞平台。</span>',
+
+                'hero-desc': '利益最大化。實時對比，確保你從市場中榨取每一分錢的額外回報。',
+
+                'stat-checks': '利潤優化次數', 'stat-rewards': '解鎖總價值', 'stat-verify': '數據精準度', 'stat-sources': '活躍平台數',
+
+                'nav-cc': '信用卡', 'nav-loans': '私人貸款', 'nav-bank': '銀行戶口', 'nav-securities': '證券戶口', 'nav-cashback': '網購回贈',
+
+                'btn-refresh': '掃描市場最高利潤', 'last-updated': '最後掃描：', 'label-select-prod': '目標產品', 'label-core-details': '產品基準資訊',
+
+                'label-recom-platform': '最優回報平台', 'label-chart-title': '利潤機會對比 (HK$)', 'label-chart-title-percent': '回贈率對比 (%)',
+
+                'col-point': '利潤維度', 'm-bank': '銀行基礎收益', 'm-extra': '平台獨家加乘', 'm-details': '收益機制',
+
+                'm-process': '獨家獎賞條款', 'm-req': '獲取門檻', 'm-total': '最大潛在收益', 'm-link': '直接獲利', 'best-reason': '已鎖定市場最高超額回報。',
+
+                'check-src': '獲取最高收益', 'not-listed': '未解鎖', 'toast-success': '已成功驗證市場所有獲利機會。', 'select-one': '從高價值選項中擇一',
+
+                'label-voices': '香港用戶獲利心得',
+
+                'footer-brand-desc': '香港首個專為極大化獎賞收益而設的對比平台。我們實時掃描全港各大推廣活動，助你鎖定隱藏利潤。',
+
+                'footer-social-title': '追蹤我們', 'footer-legal-title': '法律聲明', 'footer-terms': '使用條款', 'footer-privacy': '隱私政策', 'footer-cookies': 'Cookie 設定',
+
+                'footer-copy': '&copy; 2026 Deal on Deal. 版權所有。',
+
+                'footer-notice': '使用本網站即表示接受我們的使用條款和隱私政策。所有對比數據僅供參考，以各金融機構及平台最終公佈為準。'
+
+            }
+
+        };
+
+
+
+        const siteBrands = {
+
+            'TheBestDeal': { color: '#FF1493', logo: 'https://thebestdeal.asia/wp-content/uploads/2023/10/thebestdeal-logo-v3.png', icon: 'star', home: 'https://thebestdeal.asia/' },
+
+            'MoneyHero': { color: '#0052ff', logo: 'moneyhero.png', icon: 'zap', home: 'https://www.moneyhero.com.hk/zh/credit-card' },
+
+            'MoneySmart': { color: '#00cc88', logo: 'moneysmart.png', icon: 'shield-check', home: 'https://www.moneysmart.hk/zh-hk/credit-cards' },
+
+            'HongKongCard': { color: '#003399', logo: 'hongkongcard.png', icon: 'credit-card', home: 'https://www.hongkongcard.com/' },
+
+            'MrMiles': { color: '#004a99', logo: 'mrmiles.webp', icon: 'plane', home: 'https://www.mrmiles.hk/' },
+
+            'FlyForMiles': { color: '#00adef', logo: 'flyformiles.jpg', icon: 'map', home: 'https://flyformiles.hk/' },
+
+            'HKTVmall': { color: '#7fa32b', logo: 'hktvmall.jpeg', icon: 'shopping-cart', home: 'https://www.hktvmall.com/' },
+
+            'ShopBack': { color: '#ff4747', logo: 'ShopBack.png', icon: 'percent', home: 'https://www.shopback.com.hk/' }
+
+        };
+
+
+
+        const categorySites = {
+
+            'credit-cards': ['TheBestDeal', 'MoneyHero', 'MoneySmart', 'HongKongCard', 'MrMiles', 'FlyForMiles'],
+
+            'loans': ['TheBestDeal', 'MoneyHero', 'MoneySmart', 'HongKongCard'],
+
+            'bank-accounts': ['TheBestDeal', 'MoneyHero', 'MoneySmart', 'FlyForMiles'],
+
+            'securities': ['TheBestDeal', 'MoneyHero', 'MoneySmart', 'HongKongCard', 'MrMiles', 'FlyForMiles'],
+
+            'cashback': ['HKTVmall', 'ShopBack']
+
+        };
+
+
+
+        let db = {
+
+            'credit-cards': [
+
+                { id: 'citi-cashback', name: 'Citi Cash Back Card', nameZh: '花旗 Cash Back 信用卡', 
+
+                  specs: { annualFee: '1st Year Free', baseReward: '2% Dining', type: 'Cashback', minIncome: 'HK$120k' },
+
+                  offers: { 
+
+                      'TheBestDeal': { bank: 800, extraOptions: [{v: 600, t: 'HK$600 Apple'}, {v: 700, t: 'HK$700 Cash Rebate'}], processTime: 'New Customer Only', requirement: 'HK$8,000 Spend', link: 'https://thebestdeal.asia/' }, 
+
+                      'MoneyHero': { bank: 800, extraOptions: [{v: 300, t: 'HK$300 Coupon'}], processTime: 'No Citi Card in 12m', requirement: 'HK$8,000 Spend', link: 'https://www.moneyhero.com.hk/' }, 
+
+                      'MoneySmart': { bank: 800, extraOptions: [], processTime: 'Must use MS link', requirement: 'HK$8,000 Spend', link: 'https://www.moneysmart.hk/' }, 
+
+                      'HongKongCard': { bank: 800, extraOptions: [{v: 400, t: 'Supermarket Voucher'}], processTime: 'Register on HKC App', requirement: 'HK$8,000 Spend', link: 'https://www.hongkongcard.com/' }, 
+
+                      'MrMiles': { bank: 800, extraOptions: [{v: 500, t: 'Cash Rebate'}], processTime: 'New Customers Only', requirement: 'HK$8,000 Spend', link: 'https://www.mrmiles.hk/' }, 
+
+                      'FlyForMiles': { bank: 800, extraOptions: [{v: 200, t: 'Cash Rebate'}], processTime: 'Provide Email to FFM', requirement: 'HK$8,000 Spend', link: 'https://flyformiles.hk/' } 
+
+                  },
+
+                  reviews: [
+
+                      { user: 'Alpha_Hunter_92', rating: 5, comment: 'TBD offered the highest alpha. Maximized my rebate in record time.', commentZh: 'TBD 提供咗最高嘅超額回饋，係我用過獲利最快嘅平台。' },
+
+                      { user: 'HK_Finance_Whiz', rating: 5, comment: 'Comparison revealed a HK$400 gap in potential benefit. Direct gain.', commentZh: '對比完發現唔同平台利潤差成$400，呢度幫我執多咗。' }
+
+                  ]
+
+                },
+
+                { id: 'amex-explorer', name: 'Amex Explorer Card', nameZh: '美國運通 Explorer 信用卡', 
+
+                  specs: { annualFee: '1st Year Free', baseReward: 'HK$3 = 1 Mile', type: 'Miles', minIncome: 'HK$300k' },
+
+                  offers: { 
+
+                      'TheBestDeal': { bank: 3000, extraOptions: [{v: 1500, t: 'Exclusive Tech Gift'}, {v: 2000, t: 'Luxury Hotel Voucher'}], processTime: 'New Basic Cardmembers', requirement: 'HK$5,000 Spend', link: 'https://thebestdeal.asia/' }, 
+
+                      'MoneyHero': { bank: 3000, extraOptions: [{v: 500, t: 'AirPods Pro'}], processTime: 'Via MoneyHero only', requirement: 'HK$5,000 Spend', link: 'https://www.moneyhero.com.hk/' }, 
+
+                      'MoneySmart': { bank: 3000, extraOptions: [{v: 800, t: 'iPad (9th Gen)'}, {v: 700, t: 'Dyson Supersonic'}], processTime: 'MoneySmart SmartRewards', requirement: 'HK$5,000 Spend', link: 'https://www.moneysmart.hk/' }, 
+
+                      'MrMiles': { bank: 3000, extraOptions: [{v: 1000, t: 'AM Miles Booster'}], processTime: 'Referral link required', requirement: 'HK$5,000 Spend', link: 'https://www.mrmiles.hk/' }, 
+
+                      'FlyForMiles': { bank: 3000, extraOptions: [{v: 1200, t: 'Direct Cash'}], processTime: 'Limited Time Flash Deal', requirement: 'HK$5,000 Spend', link: 'https://flyformiles.hk/' } 
+
+                  },
+
+                  reviews: [
+
+                      { user: 'GainMaster', rating: 5, comment: 'Never settle for bank offers. This tool extracts the maximum market value.', commentZh: '唔好傻傻地直接去銀行申請，喺呢度先可以榨乾市場最大價值。' },
+
+                      { user: 'MilesOptimized', rating: 5, comment: 'The variance between platforms is huge. Glad I leveraged this.', commentZh: '平台之間嘅收益差距大到驚人，好彩我有用呢度對比。' }
+
+                  ]
+
+                }
+
+            ],
+
+            'loans': [
+
+                { id: 'scb-loan', name: 'SCB Personal Loan', nameZh: '渣打分期貸款', 
+
+                  specs: { apr: '1.85% - 4.5%', maxTerm: '60 Months', minAmount: 'HK$5,000' },
+
+                  offers: { 
+
+                      'TheBestDeal': { bank: 0, extraOptions: [{v: 3500, t: 'Cash Rebate'}, {v: 4000, t: 'High-end Smartphone'}], processTime: 'Drawdown within 1 month', requirement: 'Drawdown > HK$100k', link: 'https://thebestdeal.asia/' }, 
+
+                      'MoneyHero': { bank: 0, extraOptions: [{v: 2000, t: 'E-Coupon'}], processTime: 'New Loan Customers', requirement: 'Drawdown > HK$100k', link: 'https://www.moneyhero.com.hk/' }, 
+
+                      'MoneySmart': { bank: 0, extraOptions: [{v: 1500, t: 'Smart Points'}], processTime: 'MoneySmart Exclusive', requirement: 'Drawdown > HK$100k', link: 'https://www.moneysmart.hk/' }, 
+
+                      'HongKongCard': { bank: 0, extraOptions: [{v: 3000, t: 'Coupon'}], processTime: 'Upload Agreement', requirement: 'Drawdown > HK$100k', link: 'https://www.hongkongcard.com/' } 
+
+                  }
+
+                }
+
+            ],
+
+            'bank-accounts': [
+
+                { id: 'livi-bank', name: 'livi Bank Savings', nameZh: 'livi Bank 儲蓄戶口', 
+
+                  specs: { interest: '1% - 3% p.a.', minBalance: 'HK$0', accountType: 'Virtual Bank' },
+
+                  offers: { 
+
+                      'TheBestDeal': { bank: 200, extraOptions: [{v: 300, t: 'Startup Bonus'}, {v: 350, t: 'Referral Credit'}], processTime: 'Invitation Code Required', requirement: 'Account Opening', link: 'https://thebestdeal.asia/' }, 
+
+                      'MoneyHero': { bank: 200, extraOptions: [{v: 100, t: 'Cashback'}], processTime: 'Standard Reward', requirement: 'Account Opening', link: 'https://www.moneyhero.com.hk/' }, 
+
+                      'MoneySmart': { bank: 200, extraOptions: [{v: 150, t: 'HKTVmall Credit'}], processTime: 'SmartRewards Program', requirement: 'Account Opening', link: 'https://www.moneysmart.hk/' }, 
+
+                      'FlyForMiles': { bank: 200, extraOptions: [{v: 250, t: 'Cash'}], processTime: 'Special Campaign', requirement: 'Account Opening', link: 'https://flyformiles.hk/' } 
+
+                  }
+
+                }
+
+            ],
+
+            'securities': [
+
+                { id: 'tiger', name: 'Tiger Brokers', nameZh: '老虎證券', 
+
+                  specs: { commission: 'US$0 (Promo)', market: 'HK/US Stocks', minDeposit: 'HK$10,000' },
+
+                  offers: { 
+
+                      'TheBestDeal': { bank: 800, extraOptions: [{v: 500, t: 'Stock Voucher'}, {v: 600, t: 'Trade Subsidy'}], processTime: 'First Deposit Only', requirement: 'Deposit HK$10k', link: 'https://thebestdeal.asia/' }, 
+
+                      'MoneyHero': { bank: 800, extraOptions: [{v: 200, t: 'Stock Voucher'}], processTime: 'MoneyHero Link', requirement: 'Deposit HK$10k', link: 'https://www.moneyhero.com.hk/' }, 
+
+                      'MoneySmart': { bank: 800, extraOptions: [{v: 300, t: 'Cash Rebate'}], processTime: 'Account Maintenance 30D', requirement: 'Deposit HK$10k', link: 'https://www.moneysmart.hk/' }, 
+
+                      'HongKongCard': { bank: 800, extraOptions: [{v: 150, t: 'Market Gift'}], processTime: 'CCID Registration', requirement: 'Deposit HK$10k', link: 'https://www.hongkongcard.com/' }, 
+
+                      'MrMiles': { bank: 800, extraOptions: [{v: 400, t: 'Market Points'}], processTime: 'Referral Scheme', requirement: 'Deposit HK$10k', link: 'https://www.mrmiles.hk/' }, 
+
+                      'FlyForMiles': { bank: 800, extraOptions: [{v: 350, t: 'Cash'}], processTime: 'One-off Reward', requirement: 'Deposit HK$10k', link: 'https://flyformiles.hk/' } 
+
+                  }
+
+                }
+
+            ],
+
+            'cashback': [
+
+                { id: 'agoda', name: 'Agoda', nameZh: 'Agoda 雅高達', 
+
+                  specs: { category: 'Travel', trackingTime: '3 days', payoutTime: '60-90 Days' },
+
+                  offers: { 
+
+                      'HKTVmall': { rate: 6.0, extraOptions: [{v: 6.0, t: 'Base Rebate'}], processTime: 'Mall Dollar Conversion', requirement: 'Any booking', link: 'https://www.hktvmall.com/' }, 
+
+                      'ShopBack': { rate: 7.0, extraOptions: [{v: 7.0, t: 'App Only Promo'}, {v: 5.0, t: 'Desktop Rate'}], processTime: 'Redirect via Shopback', requirement: 'App booking only', link: 'https://www.shopback.com.hk/' } 
+
+                  }
+
+                }
+
+            ]
+
+        };
+
+
+
+        let currentLang = 'en';
+
+        let currentCategory = 'credit-cards';
+
+        let currentProductIndex = 0;
+
+        let chartInstance = null;
+
+
+
+        function init() {
+
+            updateTimestamp();
+
+            setupToggles();
+
+            setupEventListeners();
+
+            renderCategory();
+
+        }
+
+
+
+        function setupToggles() {
+
+            document.getElementById('theme-toggle').addEventListener('click', () => {
+
+                document.documentElement.classList.toggle('dark');
+
+                renderProductData();
+
+            });
+
+            document.getElementById('lang-toggle').addEventListener('click', () => {
+
+                currentLang = currentLang === 'en' ? 'zh' : 'en';
+
+                updateLanguageUI();
+
+            });
+
+        }
+
+
+
+        function updateLanguageUI() {
+
+            document.getElementById('lang-text').textContent = currentLang === 'en' ? 'EN' : '繁中';
+
+            const lang = i18n[currentLang];
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+
+                const key = el.getAttribute('data-i18n');
+
+                if (lang[key]) el.innerHTML = lang[key];
+
+            });
+
+            document.getElementById('hero-title').innerHTML = lang['hero-title'];
+
+            updateTimestamp();
+
+            renderCategory();
+
+        }
+
+
+
+        function updateTimestamp() {
+
+            const now = new Date();
+
+            document.getElementById('last-updated-time').textContent = `${now.toLocaleTimeString(currentLang === 'en' ? 'en-US' : 'zh-HK', { hour: 'numeric', minute: '2-digit', hour12: true })}`;
+
+        }
+
+
+
+        function setupEventListeners() {
+
+            document.getElementById('product-selector').addEventListener('change', (e) => {
+
+                currentProductIndex = parseInt(e.target.value);
+
+                renderProductData();
+
+            });
+
+            document.getElementById('update-offers-btn').addEventListener('click', simulateUpdate);
+
+        }
+
+
+
+        window.switchTab = (category) => {
+
+            currentCategory = category;
+
+            currentProductIndex = 0;
+
+            document.querySelectorAll('.tab-btn').forEach(b => {
+
+                b.classList.remove('border-brand', 'text-brand');
+
+                b.classList.add('border-transparent', 'text-gray-500');
+
+            });
+
+            document.getElementById(`tab-${category}`).classList.remove('border-transparent', 'text-gray-500');
+
+            document.getElementById(`tab-${category}`).classList.add('border-brand', 'text-brand');
+
+            renderCategory();
+
+        };
+
+
+
+        function renderCategory() {
+
+            const selector = document.getElementById('product-selector');
+
+            selector.innerHTML = db[currentCategory].map((p, i) => `<option value="${i}">${currentLang === 'en' ? p.name : p.nameZh}</option>`).join('');
+
+            renderProductData();
+
+        }
+
+
+
+        function calculateTotalRange(bank, options, isCashback) {
+
+            if (!options || options.length === 0) return { min: bank, max: bank };
+
+            const values = options.map(o => o.v);
+
+            const minExtra = Math.min(...values);
+
+            const maxExtra = Math.max(...values);
+
+            return {
+
+                min: isCashback ? minExtra : (bank + minExtra),
+
+                max: isCashback ? maxExtra : (bank + maxExtra)
+
+            };
+
+        }
+
+
+
+        function renderProductData() {
+
+            const product = db[currentCategory][currentProductIndex];
+
+            const lang = i18n[currentLang];
+
+            const currentSites = categorySites[currentCategory];
+
+            const isCashback = currentCategory === 'cashback';
+
+            const vPrefix = isCashback ? '' : 'HK$';
+
+            const vSuffix = isCashback ? '%' : '';
+
+            
+
+            // 渲染評語
+
+            const reviewsContainer = document.getElementById('reviews-container');
+
+            if (product.reviews && product.reviews.length > 0) {
+
+                reviewsContainer.innerHTML = product.reviews.map(r => `
+
+                    <div class="review-card bg-white dark:bg-navy-800 p-3 rounded-lg border border-gray-200 dark:border-navy-700 flex flex-col gap-2 flex-shrink-0">
+
+                        <div class="flex justify-between items-center">
+
+                            <span class="text-[10px] font-black text-brand uppercase">${r.user}</span>
+
+                            <div class="flex text-yellow-400">
+
+                                ${Array(5).fill(0).map((_, i) => `<i data-lucide="star" class="h-2 w-2 ${i < r.rating ? 'fill-current' : ''}"></i>`).join('')}
+
+                            </div>
+
+                        </div>
+
+                        <p class="text-[11px] leading-relaxed text-gray-600 dark:text-gray-300 italic font-medium">"${currentLang === 'en' ? r.comment : r.commentZh}"</p>
+
+                    </div>
+
+                `).join('');
+
+                const avg = product.reviews.reduce((a, b) => a + b.rating, 0) / product.reviews.length;
+
+                document.getElementById('star-summary').innerHTML = `<span class="text-[10px] font-bold text-gray-400 mr-1">${avg.toFixed(1)}</span><i data-lucide="star" class="h-3 w-3 text-yellow-400 fill-current"></i>`;
+
+            } else {
+
+                reviewsContainer.innerHTML = `<p class="text-xs text-gray-400 italic py-2">No strategy insights yet.</p>`;
+
+                document.getElementById('star-summary').innerHTML = '';
+
+            }
+
+
+
+            // 表格渲染
+
+            const headRow = document.getElementById('table-head-row');
+
+            headRow.innerHTML = `<th class="p-4 sticky-col bg-gray-50 dark:bg-navy-950 border-r border-gray-200 dark:border-navy-800 z-20 w-40">${lang['col-point']}</th>` + 
+
+                currentSites.map(site => {
+
+                    const brand = siteBrands[site];
+
+                    const isOurSite = site === 'TheBestDeal';
+
+                    return `<th class="p-4 text-center min-w-[150px] ${isOurSite ? 'bg-brand/5' : ''}">
+
+                        <div class="flex flex-col items-center gap-2">
+
+                            <div class="h-12 w-full flex items-center justify-center p-2 rounded-lg bg-white dark:bg-navy-900 border ${isOurSite ? 'border-brand/40' : 'border-gray-100 dark:border-navy-800'}">
+
+                                <img src="${brand.logo}" alt="${site}" class="brand-logo-img max-h-full max-w-full object-contain" onerror="this.src='https://placehold.co/100x40?text=${site}'">
+
+                            </div>
+
+                            <span class="text-[10px] font-black tracking-widest ${isOurSite ? 'text-brand' : 'text-gray-500'} uppercase">${site}</span>
+
+                        </div>
+
+                    </th>`;
+
+                }).join('');
+
+
+
+            document.getElementById('product-specs').innerHTML = Object.entries(product.specs).map(([k, v]) => `<li class="flex justify-between border-b border-gray-100 dark:border-navy-800 pb-1"><span class="text-gray-400 font-bold uppercase text-[10px] tracking-wider">${k}</span><span class="font-bold text-right ml-2 text-gray-700 dark:text-gray-200 text-[11px]">${v}</span></li>`).join('');
+
+
+
+            let bestSite = '', bestMaxVal = -1, siteRanges = {};
+
+            currentSites.forEach(site => {
+
+                const offer = product.offers[site];
+
+                if (offer) {
+
+                    const range = calculateTotalRange(offer.bank || 0, offer.extraOptions, isCashback);
+
+                    siteRanges[site] = range;
+
+                    if (range.max > bestMaxVal) { bestMaxVal = range.max; bestSite = site; }
+
+                } else { siteRanges[site] = null; }
+
+            });
+
+
+
+            document.getElementById('best-site-name').textContent = bestSite || 'N/A';
+
+            document.getElementById('best-site-reason').textContent = bestSite ? lang['best-reason'] : '';
+
+
+
+            const tbody = document.getElementById('comparison-table-body');
+
+            let tableHtml = '';
+
+            
+
+            // 修正：Bank Yield 應該在除了 Cashback 以外的所有類別顯示
+
+            const metrics = [
+
+                { id: 'bank', label: 'm-bank', skipIf: isCashback }, 
+
+                { id: 'options', label: 'm-extra' }, 
+
+                { id: 'processTime', label: 'm-process' }, 
+
+                { id: 'requirement', label: 'm-req' }
+
+            ];
+
+
+
+            metrics.forEach(m => {
+
+                if (m.skipIf) return;
+
+                tableHtml += `<tr class="hover:bg-gray-50/50 dark:hover:bg-navy-800/30">
+
+                    <td class="p-4 font-bold sticky-col bg-white dark:bg-navy-900 border-r border-gray-100 dark:border-navy-800 whitespace-nowrap text-gray-500">${lang[m.label]}</td>
+
+                    ${currentSites.map(site => {
+
+                        const o = product.offers[site];
+
+                        if (!o) return `<td class="text-center p-4 text-gray-300 font-light italic">${lang['not-listed']}</td>`;
+
+                        
+
+                        let display = '';
+
+                        if (m.id === 'bank') {
+
+                            display = `${vPrefix}${o.bank || 0}${vSuffix}`;
+
+                        } else if (m.id === 'options') {
+
+                            display = o.extraOptions.map(opt => `
+
+                                <div class="mb-1 last:mb-0">
+
+                                    <span class="text-brand font-black">${vPrefix}${opt.v}${vSuffix}</span> 
+
+                                    <span class="text-[10px] opacity-70">(${opt.t})</span>
+
+                                </div>
+
+                            `).join('') || `<span class="text-gray-300 italic">${lang['not-listed']}</span>`;
+
+                        } else {
+
+                            display = `<span class="font-bold text-gray-900 dark:text-white text-xs">${o[m.id]}</span>`;
+
+                        }
+
+                        
+
+                        return `<td class="text-center p-4 ${site === 'TheBestDeal' ? 'bg-brand/5' : ''}">${display}</td>`;
+
+                    }).join('')}
+
+                </tr>`;
+
+            });
+
+
+
+            tableHtml += `<tr class="border-t-2 border-brand/20 bg-brand/5"><td class="p-4 font-black sticky-col bg-gray-50 dark:bg-navy-950 border-r border-gray-100 dark:border-navy-800 text-gray-900 dark:text-white uppercase tracking-tighter">${lang['m-total']}</td>${currentSites.map(s => {
+
+                const r = siteRanges[s]; if (!r) return `<td class="text-center p-4 text-gray-300">-</td>`;
+
+                const rangeDisplay = r.min === r.max ? `${vPrefix}${r.min}${vSuffix}` : `${vPrefix}${r.min} - ${vPrefix}${r.max}${vSuffix}`;
+
+                return `<td class="text-center p-4 text-sm font-black ${s === bestSite ? 'text-brand scale-105' : 'text-gray-400'} ${s === 'TheBestDeal' ? 'bg-brand/10' : ''}">${rangeDisplay}</td>`;
+
+            }).join('')}</tr><tr class="bg-gray-50 dark:bg-navy-950/20"><td class="p-4 font-bold sticky-col bg-gray-50 dark:bg-navy-950 border-r border-gray-100 dark:border-navy-800 text-brand uppercase text-[10px] tracking-widest">${lang['m-link']}</td>${currentSites.map(site => `<td class="text-center p-4 ${site === 'TheBestDeal' ? 'bg-brand/5' : ''}">${product.offers[site] ? `<a href="${product.offers[site].link}" target="_blank" class="px-4 py-2 bg-brand text-white rounded font-bold text-xs hover:bg-brand-dark transition-colors inline-flex items-center gap-1.5 shadow-md shadow-brand/20">${lang['check-src']} <i data-lucide="shield-check" class="h-3 w-3"></i></a>` : `<span class="text-gray-400 italic text-xs">${lang['not-listed']}</span>`}</td>`).join('')}</tr>`;
+
+            tbody.innerHTML = tableHtml;
+
+            const chartData = {}; currentSites.forEach(s => chartData[s] = siteRanges[s] ? siteRanges[s].max : 0);
+
+            renderChart(chartData, currentSites, isCashback);
+
+            lucide.createIcons();
+
+        }
+
+
+
+        function renderChart(totals, currentSites, isCashback) {
+
+            const ctx = document.getElementById('valueChart').getContext('2d');
+
+            const isDark = document.documentElement.classList.contains('dark');
+
+            const data = currentSites.map(s => totals[s] || 0);
+
+            const colors = currentSites.map(s => s === 'TheBestDeal' ? '#FF1493' : (isDark ? '#334e68' : '#cbd5e1'));
+
+            if (chartInstance) chartInstance.destroy();
+
+            chartInstance = new Chart(ctx, {
+
+                type: 'bar', data: { labels: currentSites, datasets: [{ data, backgroundColor: colors, borderRadius: 6 }] },
+
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } },
+
+                    scales: { y: { beginAtZero: true, grid: { color: isDark ? '#1e293b' : '#f1f5f9' }, ticks: { color: '#94a3b8', callback: v => isCashback ? v + '%' : v } },
+
+                        x: { grid: { display: false }, ticks: { color: '#94a3b8', font: { size: 10, weight: 'bold' } } }
+
+                    }
+
+                }
+
+            });
+
+        }
+
+
+
+        function simulateUpdate() {
+
+            const btn = document.getElementById('update-offers-btn');
+
+            const icon = document.getElementById('update-icon');
+
+            btn.disabled = true; icon.classList.add('animate-spin');
+
+            setTimeout(() => {
+
+                icon.classList.remove('animate-spin'); btn.disabled = false;
+
+                renderProductData(); updateTimestamp();
+
+                const toast = document.getElementById('toast');
+
+                document.getElementById('toast-msg').textContent = i18n[currentLang]['toast-success'];
+
+                toast.classList.remove('translate-y-full', 'opacity-0');
+
+                setTimeout(() => toast.classList.add('translate-y-full', 'opacity-0'), 3000);
+
+            }, 800);
+
+        }
+
+
+
+        init();
+
+    </script>
+
+</body>
+
+</html>

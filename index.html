@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deal on Deal | Daily Compare the Comparators</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: { 50: '#f0f4f8', 100: '#d9e2ec', 200: '#bcccdc', 300: '#9fb3c8', 400: '#829ab1', 500: '#627d98', 600: '#486581', 700: '#334e68', 800: '#243b53', 900: '#102a43', 950: '#0b1c2d' },
+                        brand: {
+                            light: '#FF69B4',
+                            DEFAULT: '#FF1493',
+                            dark: '#C71585'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-900 dark:bg-navy-950 dark:text-gray-100 transition-colors duration-300 antialiased flex flex-col min-h-screen">
+
+    <nav class="fixed w-full z-50 bg-white/90 dark:bg-navy-900/90 backdrop-blur-md border-b border-gray-200 dark:border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.location.reload()">
+                    <i data-lucide="zap" class="h-8 w-8 text-brand"></i>
+                    <span class="font-black text-2xl tracking-tighter italic text-gray-900 dark:text-white">Deal on Deal</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium" id="nav-links">
+                    <a href="#compare-section" onclick="switchTab('credit-cards')" data-i18n="nav-cc" class="hover:text-brand transition-colors">Credit Cards</a>
+                    <a href="#compare-section" onclick="switchTab('loans')" data-i18n="nav-loans" class="hover:text-brand transition-colors">Loans</a>
+                    <a href="#compare-section" onclick="switchTab('bank-accounts')" data-i18n="nav-bank" class="hover:text-brand transition-colors">Bank Accounts</a>
+                    <a href="#compare-section" onclick="switchTab('securities')" data-i18n="nav-securities" class="hover:text-brand transition-colors">Securities</a>
+                    <a href="#compare-section" onclick="switchTab('cashback')" data-i18n="nav-cashback" class="hover:text-brand transition-colors">Cashback</a>
+                </div>
+                <div class="flex items-center space-x-2 sm:space-x-4">
+                    <button id="lang-toggle" class="px-3 py-1.5 text-xs font-bold border border-gray-200 dark:border-navy-700 rounded-lg hover:bg-gray-100 dark:hover:bg-navy-800 transition-colors flex items-center gap-1">
+                        <i data-lucide="languages" class="h-3 w-3"></i>
+                        <span id="lang-text">EN</span>
+                    </button>
+                    <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-navy-800 transition-colors">
+                        <i data-lucide="moon" class="h-5 w-5 hidden dark:block text-gray-300"></i>
+                        <i data-lucide="sun" class="h-5 w-5 block dark:hidden text-gray-600"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-24 pb-12 sm:pt-32 sm:pb-12 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50 dark:from-navy-900 dark:to-navy-950 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-gray-900 dark:text-white mb-4" id="hero-title">
+                Daily compare the <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-light to-brand">comparators.</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto" data-i18n="hero-desc">
+                Real-time side-by-side analysis of exclusive rewards. Verify who offers the absolute best deal.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10 max-w-3xl mx-auto">
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+                    <p class="text-2xl font-black text-brand">14,208</p>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-checks">Checks Today</p>
+                </div>
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+                    <p class="text-2xl font-black text-brand">HK$3.8M</p>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-rewards">Total Rewards Found</p>
+                </div>
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+                    <p class="text-2xl font-black text-brand">99.2%</p>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-verify">Verification Rate</p>
+                </div>
+                <div class="bg-white dark:bg-navy-900 p-4 rounded-xl border border-gray-200 dark:border-navy-800 shadow-sm">
+                    <p class="text-2xl font-black text-brand">124+</p>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest" data-i18n="stat-sources">Live Sources</p>
+                </div>
+            </div>
+            <button id="update-offers-btn" class="w-full sm:w-auto px-8 py-3.5 border border-brand/20 text-base font-bold rounded-lg text-brand dark:text-brand-light bg-brand/5 dark:bg-brand/10 hover:bg-brand/10 dark:hover:bg-brand/20 flex items-center justify-center gap-2 transition-all mx-auto">
+                <i data-lucide="refresh-cw" class="h-5 w-5" id="update-icon"></i>
+                <span data-i18n="btn-refresh">Refresh Market Prices</span>
+            </button>
+            <p class="text-sm text-gray-500 mt-6 flex items-center justify-center gap-1.5 font-medium">
+                <i data-lucide="clock" class="h-4 w-4"></i> <span data-i18n="last-updated">Last updated:</span> <span id="last-updated-time"></span>
+            </p>
+        </div>
+    </header>
+
+    <main id="compare-section" class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+        <div class="flex overflow-x-auto border-b border-gray-200 dark:border-navy-800 mb-8 hide-scrollbar" id="tab-bar">
+            <button onclick="switchTab('credit-cards')" id="tab-credit-cards" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 font-bold text-sm flex items-center gap-2 transition-colors border-brand text-brand">
+                <i data-lucide="credit-card" class="h-4 w-4"></i> <span data-i18n="nav-cc">Credit Cards</span>
+            </button>
+            <button onclick="switchTab('loans')" id="tab-loans" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+                <i data-lucide="banknote" class="h-4 w-4"></i> <span data-i18n="nav-loans">Loans</span>
+            </button>
+            <button onclick="switchTab('bank-accounts')" id="tab-bank-accounts" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+                <i data-lucide="landmark" class="h-4 w-4"></i> <span data-i18n="nav-bank">Bank Accounts</span>
+            </button>
+            <button onclick="switchTab('securities')" id="tab-securities" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+                <i data-lucide="trending-up" class="h-4 w-4"></i> <span data-i18n="nav-securities">Securities</span>
+            </button>
+            <button onclick="switchTab('cashback')" id="tab-cashback" class="tab-btn whitespace-nowrap py-4 px-6 border-b-2 border-transparent font-bold text-sm text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 flex items-center gap-2 transition-colors">
+                <i data-lucide="shopping-bag" class="h-4 w-4"></i> <span data-i18n="nav-cashback">Cashback</span>
+            </button>
+        </div>
+
+        <div id="tab-content">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+                <div class="lg:col-span-1 bg-white dark:bg-navy-900 rounded-xl border border-gray-200 dark:border-navy-800 p-5 shadow-sm">
+                    <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" data-i18n="label-select-prod">Select Product</label>
+                    <select id="product-selector" class="block w-full px-3 py-2.5 text-base border-gray-300 dark:border-navy-700 rounded-lg bg-gray-50 dark:bg-navy-950 text-gray-900 dark:text-white focus:ring-brand cursor-pointer font-bold"></select>
+                    <div class="mt-6 pt-6 border-t border-gray-100 dark:border-navy-800">
+                        <h4 class="text-xs font-bold text-brand uppercase tracking-widest mb-3" data-i18n="label-core-details">Core Product Details</h4>
+                        <ul id="product-specs" class="space-y-3 text-sm"></ul>
+                    </div>
+                </div>
+                <div class="lg:col-span-2 flex flex-col gap-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="bg-brand text-white rounded-xl p-6 shadow-xl relative overflow-hidden">
+                            <div class="relative z-10">
+                                <h3 class="text-xs font-bold uppercase tracking-widest opacity-80 mb-1" data-i18n="label-recom-platform">Top Market Reward</h3>
+                                <p id="best-site-name" class="text-3xl font-black mb-2">Calculating...</p>
+                                <p id="best-site-reason" class="text-xs bg-white/20 inline-block px-2 py-1 rounded font-medium"></p>
+                            </div>
+                            <i data-lucide="award" class="absolute -right-4 -bottom-4 h-32 w-32 opacity-10 rotate-12"></i>
+                        </div>
+                        <div class="bg-white dark:bg-navy-900 rounded-xl border border-gray-200 dark:border-navy-800 p-4 shadow-sm h-full min-h-[160px] flex flex-col">
+                            <h3 id="chart-title" class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" data-i18n="label-chart-title">Total Value Comparison (HK$)</h3>
+                            <div class="flex-grow relative w-full h-full">
+                                <canvas id="valueChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-100/50 dark:bg-navy-900/50 rounded-xl p-4 border border-gray-200 dark:border-navy-800">
+                        <div class="flex justify-between items-center mb-3">
+                            <h3 class="text-xs font-bold text-gray-500 uppercase tracking-widest flex items-center gap-2">
+                                <i data-lucide="message-square" class="h-3 w-3"></i> <span data-i18n="label-voices">Market Voices (HK)</span>
+                            </h3>
+                            <div class="flex gap-1" id="star-summary"></div>
+                        </div>
+                        <div class="flex gap-4 overflow-x-auto hide-scrollbar pb-2" id="reviews-container"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-gray-200 dark:border-navy-800 overflow-hidden">
+                <div class="px-5 py-4 border-b border-gray-200 dark:border-navy-800 flex justify-start items-center bg-gray-50 dark:bg-navy-950/50">
+                    <h2 class="text-sm font-black text-gray-500 uppercase tracking-widest" data-i18n="label-analysis">Live Side-by-Side Analysis</h2>
+                </div>
+                <div class="overflow-x-auto table-scroll">
+                    <table class="w-full text-left border-collapse min-w-[1000px]">
+                        <thead>
+                            <tr id="table-head-row" class="bg-gray-50 dark:bg-navy-950/50 text-[10px] uppercase font-bold text-gray-400 border-b border-gray-200 dark:border-navy-800"></tr>
+                        </thead>
+                        <tbody id="comparison-table-body" class="text-sm divide-y divide-gray-100 dark:divide-navy-800 font-medium"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white dark:bg-navy-900 border-t border-gray-200 dark:border-navy-800 mt-auto p-8">
+        <p class="text-center text-xs font-bold text-gray-400 uppercase tracking-widest" data-i18n="footer-copy">&copy; 2026 Deal on Deal. Tracking market discrepancies for the consumer.</p>
+    </footer>
+
+    <div id="toast" class="fixed bottom-4 right-4 z-50 transform translate-y-full opacity-0 flex items-center gap-3 bg-gray-900 dark:bg-white text-white dark:text-gray-900 px-4 py-3 rounded-lg shadow-xl transition-all duration-300">
+        <div class="bg-brand rounded-full p-1"><i data-lucide="check" class="h-4 w-4 text-white"></i></div>
+        <div><p class="text-sm font-bold" id="toast-msg"></p></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
